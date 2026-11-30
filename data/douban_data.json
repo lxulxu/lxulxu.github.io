@@ -2695,5 +2695,13 @@
     "image_url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937593221.jpg",
     "rating": 3,
     "status": "done"
+  },
+  "https://movie.douban.com/subject/37100984/": {
+    "type": "movie",
+    "title": "后会友期",
+    "published": "2026-11-30",
+    "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936933522.jpg",
+    "rating": 4,
+    "status": "done"
   }
 }
