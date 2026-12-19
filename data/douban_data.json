@@ -2703,5 +2703,13 @@
     "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936933522.jpg",
     "rating": 4,
     "status": "done"
+  },
+  "https://www.douban.com/location/drama/20504271/": {
+    "type": "drama",
+    "title": "红磨坊",
+    "published": "2026-12-18",
+    "image_url": "https://img3.doubanio.com/pview/drama_subject_poster/small/public/c4cb4eed18e7b3b.jpg",
+    "rating": 4,
+    "status": "done"
   }
 }
