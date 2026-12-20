@@ -2711,5 +2711,21 @@
     "image_url": "https://img3.doubanio.com/pview/drama_subject_poster/small/public/c4cb4eed18e7b3b.jpg",
     "rating": 4,
     "status": "done"
+  },
+  "https://movie.douban.com/subject/36678425/": {
+    "type": "movie",
+    "title": "新聊斋",
+    "published": "2026-12-19",
+    "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938311030.jpg",
+    "rating": 3,
+    "status": "done"
+  },
+  "https://movie.douban.com/subject/36011202/": {
+    "type": "movie",
+    "title": "复仇者联盟5",
+    "published": "2026-12-19",
+    "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936595686.jpg",
+    "rating": 4,
+    "status": "done"
   }
 }
