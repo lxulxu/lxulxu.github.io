@@ -2727,5 +2727,13 @@
     "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936595686.jpg",
     "rating": 4,
     "status": "done"
+  },
+  "https://movie.douban.com/subject/38649349/": {
+    "type": "movie",
+    "title": "周六夜现场 第五十二季",
+    "published": "2026-12-20",
+    "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936301572.jpg",
+    "rating": 5,
+    "status": "done"
   }
 }

@@ -15,6 +15,7 @@ tags: [生活]
 - 2026-11-30. [**后会友期**](https://movie.douban.com/subject/37100984/) - rating: ★★★★☆
 - 2026-12-19. [**新聊斋**](https://movie.douban.com/subject/36678425/) - rating: ★★★☆☆
 - 2026-12-19. [**复仇者联盟5**](https://movie.douban.com/subject/36011202/) - rating: ★★★★☆
+- 2026-12-20. [**周六夜现场 第五十二季**](https://movie.douban.com/subject/38649349/) - rating: ★★★★★
 
 ## 🎭DRAMA
 - 2026-10-23. [**玛利亚的婚后生活**](https://www.douban.com/location/drama/26978765/) - rating: ★★★★☆
