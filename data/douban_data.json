@@ -2735,5 +2735,69 @@
     "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936301572.jpg",
     "rating": 5,
     "status": "done"
+  },
+  "https://movie.douban.com/subject/25853071/": {
+    "type": "movie",
+    "title": "庆余年 第一季",
+    "published": "2026-12-21",
+    "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2575362797.jpg",
+    "rating": 4,
+    "status": "done"
+  },
+  "https://movie.douban.com/subject/35431983/": {
+    "type": "movie",
+    "title": "梦中的那片海",
+    "published": "2026-12-21",
+    "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2892744226.jpg",
+    "rating": 1,
+    "status": "done"
+  },
+  "https://movie.douban.com/subject/35041292/": {
+    "type": "movie",
+    "title": "玉骨遥",
+    "published": "2026-12-21",
+    "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2874882540.jpg",
+    "rating": 1,
+    "status": "done"
+  },
+  "https://movie.douban.com/subject/35132922/": {
+    "type": "movie",
+    "title": "骄阳伴我",
+    "published": "2026-12-21",
+    "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2897429863.jpg",
+    "rating": 1,
+    "status": "done"
+  },
+  "https://movie.douban.com/subject/36289423/": {
+    "type": "movie",
+    "title": "射雕英雄传：侠之大者",
+    "published": "2026-12-21",
+    "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2917502509.jpg",
+    "rating": 1,
+    "status": "done"
+  },
+  "https://movie.douban.com/subject/26671336/": {
+    "type": "movie",
+    "title": "得闲谨制",
+    "published": "2026-12-21",
+    "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2927572599.jpg",
+    "rating": 1,
+    "status": "done"
+  },
+  "https://movie.douban.com/subject/38407550/": {
+    "type": "movie",
+    "title": "莫得闲",
+    "published": "2026-12-21",
+    "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934396884.jpg",
+    "rating": 1,
+    "status": "done"
+  },
+  "https://movie.douban.com/subject/36675942/": {
+    "type": "movie",
+    "title": "小城良方",
+    "published": "2026-12-21",
+    "image_url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936709341.jpg",
+    "rating": 1,
+    "status": "done"
   }
 }

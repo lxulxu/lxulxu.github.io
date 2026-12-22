@@ -16,6 +16,14 @@ tags: [生活]
 - 2026-12-19. [**新聊斋**](https://movie.douban.com/subject/36678425/) - rating: ★★★☆☆
 - 2026-12-19. [**复仇者联盟5**](https://movie.douban.com/subject/36011202/) - rating: ★★★★☆
 - 2026-12-20. [**周六夜现场 第五十二季**](https://movie.douban.com/subject/38649349/) - rating: ★★★★★
+- 2026-12-21. [**庆余年 第一季**](https://movie.douban.com/subject/25853071/) - rating: ★★★★☆
+- 2026-12-21. [**梦中的那片海**](https://movie.douban.com/subject/35431983/) - rating: ★☆☆☆☆
+- 2026-12-21. [**玉骨遥**](https://movie.douban.com/subject/35041292/) - rating: ★☆☆☆☆
+- 2026-12-21. [**骄阳伴我**](https://movie.douban.com/subject/35132922/) - rating: ★☆☆☆☆
+- 2026-12-21. [**射雕英雄传：侠之大者**](https://movie.douban.com/subject/36289423/) - rating: ★☆☆☆☆
+- 2026-12-21. [**得闲谨制**](https://movie.douban.com/subject/26671336/) - rating: ★☆☆☆☆
+- 2026-12-21. [**莫得闲**](https://movie.douban.com/subject/38407550/) - rating: ★☆☆☆☆
+- 2026-12-21. [**小城良方**](https://movie.douban.com/subject/36675942/) - rating: ★☆☆☆☆
 
 ## 🎭DRAMA
 - 2026-10-23. [**玛利亚的婚后生活**](https://www.douban.com/location/drama/26978765/) - rating: ★★★★☆
