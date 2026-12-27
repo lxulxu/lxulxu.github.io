@@ -2799,5 +2799,21 @@
     "image_url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936709341.jpg",
     "rating": 1,
     "status": "done"
+  },
+  "https://music.douban.com/subject/38938482/": {
+    "type": "music",
+    "title": "NEON",
+    "published": "2026-12-26",
+    "image_url": "https://img3.doubanio.com/view/subject/s/public/s35662532.jpg",
+    "rating": 4,
+    "status": "done"
+  },
+  "https://music.douban.com/subject/22241890/": {
+    "type": "music",
+    "title": "那时雨",
+    "published": "2026-12-26",
+    "image_url": "https://img3.doubanio.com/view/subject/s/public/s25965979.jpg",
+    "rating": 4,
+    "status": "done"
   }
 }

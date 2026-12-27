@@ -38,4 +38,6 @@ tags: [生活]
 ## 🎵MUSIC
 - 2026-11-03. [**Hong Kong**](https://music.douban.com/subject/39010898/) - rating: ★★★★☆
 - 2026-11-11. [**泪海**](https://music.douban.com/subject/1403347/) - rating: ★★★★☆
+- 2026-12-26. [**NEON**](https://music.douban.com/subject/38938482/) - rating: ★★★★☆
+- 2026-12-26. [**那时雨**](https://music.douban.com/subject/22241890/) - rating: ★★★★☆
 
